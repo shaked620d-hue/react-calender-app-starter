@@ -1,5 +1,4 @@
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react"
-import { build } from "vite";
 const API_KEY = "ShakedDvir"
 
 export const eventsApi = createApi({
